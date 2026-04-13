@@ -1,0 +1,137 @@
+*{
+    margin: 0; 
+    padding: 0; 
+}
+
+::-webkit-scrollbar{
+    width: 1px; 
+    height: 2px;
+}
+
+::-webkit-scrollbar-track{
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb{
+    background: #888;
+    border-radius: 1px;
+}
+
+
+body{
+    background-color: whitesmoke;
+}
+
+.headContainer{
+    box-shadow: 0 0 16px 6px black;
+    min-width: 100%; 
+    max-width: 100%; 
+}
+
+.text{
+    background-color: rgba(7, 7, 49, 0.839);
+    color: white; 
+    padding: 5px 0 5px 0; 
+    text-align: center;
+}
+
+.conText{
+    background-color: rgba(3, 137, 3, 0.867);
+    color: white; 
+    text-align: center;
+    border: 1px solid; 
+    min-width: 100%; 
+    max-width: 100%;
+    padding: 4px; 
+    margin-left: -5px;  
+    box-shadow: 0 0 16px 6px black;
+}
+
+
+.modes ol{
+    display: flex; 
+    border: 1px solid; 
+    list-style-type: none;
+    text-align: center;
+}
+
+.modes ol li{
+    border: 1px solid; 
+    min-width: 50%; 
+    max-width: 50%;
+    box-sizing: border-box;
+    padding: 5px 0 5px 0;
+}
+
+.container{
+    min-width: 80%;
+    max-width: 80%; 
+    border: 1px solid rgb(60, 52, 52); 
+    margin: auto;
+    display: flex;  
+    flex-wrap: wrap;
+    margin-top: 50px; 
+    padding: 10px; 
+    box-shadow: 0 0 16px 6px black; 
+}
+
+.inputsDiv{
+    min-width: 100%;
+    max-width: 100%;
+    margin-top: 30px; 
+    display: flex;
+    align-items: center;
+}
+
+.same{
+    min-width: 50%; 
+    max-width: 50%; 
+    font-size: 1.5rem;
+}
+
+.inputs{
+    margin-right: 0; 
+    min-width: 45%; 
+    max-width: 45%;  
+
+    height: 30px;
+    font-size: 1.5rem;
+    text-align: right;
+    border-radius: 4px;
+    margin-left: 15px; 
+}
+
+.thirddiv{
+    margin-top: 30px; 
+    min-width: 100%; 
+    max-width: 100%; 
+}
+
+.answer{
+    min-width: 50%; 
+    max-width: 50%; 
+    margin-top: 40px; 
+    font-size: 1.5rem;
+}
+
+.showans{
+    min-width: 45%; 
+    max-width: 45%; 
+    text-align: right;
+    margin-top: -25px; 
+    font-size: 1.5rem;
+    float: right; 
+    height: 40px; 
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+@media(min-width: 501px){
+    .container{
+        min-width: 50%; 
+        max-width: 50%;
+        margin-top: 50px; 
+        padding: 10px; 
+        margin-bottom: 100px; 
+    }
+}

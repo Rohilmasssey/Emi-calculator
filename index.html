@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="headContainer" id="headerDiv">
+        <div class="text">
+            <h1>EMI Calculator</h1>
+        </div>
+
+        <div class="modes">
+            <ol>
+                <li id="lightMode">Light Mode</li>
+                <li id="DarkMode">Dark Mode</li>
+            </ol>
+        </div>
+    </div>
+    <div class="container" id="container">
+        <div class="conText">
+            <h2>Calculate Your EMI</h2>
+        </div>
+        <div class="inputsDiv">
+            <p class="same">Loan Amount</p>
+            <input type="text" id="loanAmount" class="inputs" placeholder="R   ">
+        </div>
+
+        <div class="inputsDiv">
+            <p class="same">Rate of Interest (p.a)</p>
+            <input type="text" id="interest" class="inputs" placeholder="%   ">
+        </div>
+
+        <div class="inputsDiv">
+            <p class="same">Loan tenure (years)</p>
+            <input type="text" id="years" class="inputs" placeholder="Yr   ">
+        </div>
+
+        <div class="thirddiv">
+            <p class="answer">Monthly EMI</p>
+            <p class="showans" id="monthEmi">0</p>
+            <p class="answer">Principal amount</p>
+            <p class="showans" id="principalAmount">0</p>
+            <p class="answer">Total interest</p>
+            <p class="showans" id="totalInterest">0</p>
+            <p class="answer">Total Amount</p>
+            <p class="showans" id="totalAmount">0</p>
+        </div>
+    </div>
+</body>
+</html>
